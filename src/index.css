@@ -34,7 +34,7 @@ img{
   margin: auto;
 }
 
-p{
+p, a{
   margin-top: 20px;
   text-align: center;
   color: #333;

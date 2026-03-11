@@ -1,4 +1,5 @@
 import React, {useState, useEffect} from "react";
+import myProfilePic from "../IMG/IMG_2382.JPG";
 
 const daysOfWeek = [
   "Sunday",
@@ -26,13 +27,15 @@ const ProfileCard=()=>{
       <div className="card-container">
         <h1 data-testid="slackUserName">Uche Esegbue</h1>
         <hr />
-        <img data-testid="slackDisplayImage" src="./IMG/IMG_2382.JPG" alt="Profile picture" />
+        <img data-testid="slackDisplayImage" src={myProfilePic} alt="Profile picture" />
         <hr />
         <p data-testid="currentDayOfTheWeek">{currentDay}</p>
         <hr />
         <p data-testid="currentUTCTime">{utc}</p>
         <hr />
         <p data-testid="myTrack">Frontend</p>
+        <hr />
+        <a data-testid="githubURL" href="https://github.com/Ucheson123/Profile-Card-0">GitHub</a>
       </div>
     );
 }
